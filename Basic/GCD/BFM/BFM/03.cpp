@@ -2,7 +2,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 int main(){
-int a[]={16, 24, 10, 5};
+int a[]={1, 2, 3, 4};
 int n=sizeof(a)/sizeof(a[0]);
 int b[n];
 sort(a,a+n);
